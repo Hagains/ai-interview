@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 个人草稿文件（不提交）
+exercises/scratch.py
