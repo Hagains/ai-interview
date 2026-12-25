@@ -8,21 +8,29 @@
 def calc_bmi(height, weight):
     """1. 计算 BMI = weight / height**2，返回浮点数。例：calc_bmi(1.75, 68.0) ≈ 22.2"""
     # TODO: 写一行 return
-    pass
-
+    if not isinstance(weight,(int,float)) or not isinstance(height,(int,float)):
+        raise TypeError('bad operand type')
+    return weight / height ** 2
 
 def c_to_f(c):
     """2. 摄氏转华氏：F = C * 1.8 + 32。例：c_to_f(100) == 212.0"""
     # TODO
-    pass
+    return c * 1.8 + 32
 
 
 def dedup(items):
     """3. 列表去重并保持原顺序。例：dedup([3,1,2,3,2,4,1]) == [3,1,2,4]
     提示：用 set() 记录出现过的元素 + list.append()
     """
-    # TODO
-    pass
+    seen = set()
+    result = []
+
+    for x in items:
+        if x not in seen:
+            seen.add(x)
+            result.append(x)
+
+    return result
 
 
 def word_count(text):
@@ -31,7 +39,10 @@ def word_count(text):
     提示：text.split() 切词，dict.get(word, 0) + 1
     """
     # TODO
-    pass
+    freq = {}
+    for word in text.split():
+        freq[word] = freq.get(word,0) + 1
+    return freq
 
 
 def invert_dict(d):
@@ -39,8 +50,18 @@ def invert_dict(d):
     例：invert_dict({'A':90,'B':85,'C':90}) == {90:['A','C'], 85:['B']}
     提示：for k, v in d.items() + result.setdefault(v, []).append(k)
     """
-    # TODO
-    pass
+    '''
+    setdefault(v, [])
+    if v not in result:
+        result[v] = []
+    return result[]
+    '''
+
+    result = {}
+    for k, v in d.items():
+        result.setdefault(v, []).append(k)
+    return result
+    
 
 
 def multiplication_table(n=9):
@@ -50,7 +71,13 @@ def multiplication_table(n=9):
           每行用 '  '.join(...)，最后 '\\n'.join(lines)
     """
     # TODO
-    pass
+    lines = []
+    for i in range(1, n + 1):
+        row = []
+        for j in range(1, i + 1):
+            row.append(f'{j}x{i}={i*j}')
+        lines.append('  '.join(row))
+    return  '\n'.join(lines)
 
 
 def guess_number(target, guesses):
@@ -59,8 +86,12 @@ def guess_number(target, guesses):
     提示：enumerate(guesses, start=1)，猜中就 return True, i
     """
     # TODO
-    pass
-
+    i = 0
+    for g in guesses:
+        i += 1
+        if g == target:
+            return True, i
+    return False, len(guesses)
 
 def fibonacci(n):
     """8. 返回斐波那契前 n 项，从 0, 1 开始。
@@ -68,13 +99,21 @@ def fibonacci(n):
     提示：a, b = 0, 1；循环里 append(a) 后 a, b = b, a + b
     """
     # TODO
-    pass
+    a, b = 0, 1
+    result = []
+    for i in range(n):
+        result.append(a)
+        a, b = b, a + b
+    return result
 
 
 def parity(n):
     """9. 返回 '偶数' 或 '奇数'。例：parity(4) == '偶数'"""
     # TODO
-    pass
+    if n % 2 == 0:
+        return '偶数'
+    else:
+        return '奇数'
 
 
 def odd_squares(*numbers):
@@ -83,7 +122,12 @@ def odd_squares(*numbers):
     提示：numbers 是 tuple，一行列表推导即可
     """
     # TODO
-    pass
+    result = []
+    for i in numbers:
+       if i % 2 == 0:
+           continue
+       result.append(i ** 2)
+    return result
 
 
 if __name__ == '__main__':
