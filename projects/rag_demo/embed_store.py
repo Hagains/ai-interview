@@ -131,10 +131,23 @@ def create_collection(client):
     )
 
 
+# 单例嵌入模型：和 retriever 的 Milvus 连接同理，
+# 30 题评测里每题都重新 SentenceTransformer(...) 会反复加载 61MB 权重、
+# 还可能触发 hf-mirror 429 限流，所以整个进程只加载一次。
+_embed_model = None
+
+
+def get_embed_model():
+    """懒加载并缓存嵌入模型。"""
+    global _embed_model
+    if _embed_model is None:
+        _embed_model = SentenceTransformer(EMBED_MODEL)
+    return _embed_model
+
+
 def embed_query(question):
     """把用户问题也变成向量（Step 3 粗筛会调用它），必须和建库用同一个模型。"""
-    model = SentenceTransformer(EMBED_MODEL)
-    return model.encode([question], normalize_embeddings=True)[0]
+    return get_embed_model().encode([question], normalize_embeddings=True)[0]
 
 
 if __name__ == "__main__":

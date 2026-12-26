@@ -20,6 +20,20 @@ from embed_store import embed_query, DB_PATH, COLLECTION_NAME
 TOP_K = 10        # 粗筛先多捞 10 块，留给 Step 4 精排挑 3 块
 MIN_SCORE = 0.43  # 安全拒答线：最高分都不到 0.43，说明库里没相关内容
 
+# 单例连接：整个进程只建一次 MilvusClient。
+# 若每次 retrieve() 都新建+close，pymilvus 连接管理器反复重连会触发
+# gRPC "Too many pings" (ENHANCE_YOUR_CALM)，跑多题评测时必崩。
+_client = None
+
+
+def get_client():
+    """懒加载并缓存 MilvusClient，同时把集合 load 进内存（只做一次）。"""
+    global _client
+    if _client is None:
+        _client = MilvusClient(uri=str(DB_PATH))
+        _client.load_collection(collection_name=COLLECTION_NAME)
+    return _client
+
 
 def retrieve(query, top_k=TOP_K, min_score=MIN_SCORE):
     """
@@ -30,11 +44,8 @@ def retrieve(query, top_k=TOP_K, min_score=MIN_SCORE):
     # ① 问题过同一个 bge 模型，变成 512 维向量（和建库同一空间才能比）
     q_vec = embed_query(query)
 
-    # ② 连到同一个 Milvus Lite 向量库
-    client = MilvusClient(uri=str(DB_PATH))
-
-    # 单独跑本脚本时，集合可能还是 released 状态，先加载进内存才能 search
-    client.load_collection(collection_name=COLLECTION_NAME)
+    # ② 连到同一个 Milvus Lite 向量库（首次连接时自动 load_collection）
+    client = get_client()
 
     # ③ 用余弦相似度检索，取前 top_k 名，同时把正文和元数据一起取回
     #    data 要传二维列表 [向量]，limit 是最多返回几条
@@ -62,7 +73,6 @@ def retrieve(query, top_k=TOP_K, min_score=MIN_SCORE):
             "index": entity["index"],
         })
 
-    client.close()
     return results
 
 

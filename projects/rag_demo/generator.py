@@ -20,9 +20,14 @@ Step 5：生成答案（RAG 最后一步）
   4. main()          演示三种情况
 """
 
+import json
+from pathlib import Path
+
 from retriever import retrieve
 from reranker import rerank
 from llm_client import LLMClient
+
+OUT_PATH = Path(__file__).resolve().parent / "data" / "answers.json"  # 生成结果落盘，供 Step6 评测核对
 
 # system 角色消息：规定模型的行为边界，优先级高于 user 消息里的问题
 SYSTEM_PROMPT = (
@@ -66,18 +71,29 @@ def answer(query):
 
 
 def main():
-    """演示：能答 / 资料明确不提供 / 完全无关 三种情况。"""
+    """演示：能答 / 资料明确不提供 / 完全无关 三种情况，并把结果写进 data/answers.json。"""
     questions = [
         "默认气体报警阈值是多少？",
         "主控板级维修流程是什么？",
         "2027年考研国家线是多少？",
     ]
+    records = []
     for q in questions:
         print(f"\n问题：{q}")
         res = answer(q)
         print("  回答：", res["answer"])
         if res["sources"]:
             print("  参考资料：", " | ".join(res["sources"]))
+        records.append({
+            "question": q,
+            "answer": res["answer"],
+            "sources": res["sources"],
+        })
+
+    # 落在 data/answers.json：ensure_ascii=False 让中文原样可读，indent=2 缩进美化
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(records, f, ensure_ascii=False, indent=2)
+    print(f"\n已保存 {len(records)} 条结果到 {OUT_PATH}")
 
 
 if __name__ == "__main__":
