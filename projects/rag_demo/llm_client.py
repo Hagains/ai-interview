@@ -17,18 +17,22 @@ class LLMClient:
         else:
             raise ValueError("mode 只能是 local 或 cloud")
 
-    def ask(self, question, context=""):
-        """context 是检索到的参考资料；留空就是直接问模型"""
+    def ask(self, question, context="", system_prompt=""):
+        """context 是检索到的参考资料；system_prompt 用来规定回答规则（如只依据资料、无则拒答）"""
+        messages = []
+        if system_prompt:
+            messages.append({"role": "system", "content": system_prompt})
         if context:
             user_prompt = f"参考资料：\n{context}\n\n我的问题：{question}\n答案："
         else:
             user_prompt = question
+        messages.append({"role": "user", "content": user_prompt})
 
         url = f"{self.base_url}/chat/completions"
         headers = {"Authorization": f"Bearer {self.api_key}"}
         payload = {
             "model": self.model,
-            "messages": [{"role": "user", "content": user_prompt}],
+            "messages": messages,
             "temperature": 0.2,
         }
         resp = requests.post(url, headers=headers, json=payload, timeout=600)
