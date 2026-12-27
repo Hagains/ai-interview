@@ -102,6 +102,7 @@ def create_collection(client):
     """在 Milvus 里建一张表，声明每列的名字、类型和向量索引。"""
     # Milvus 和 Chroma 最大的不同：字段要提前声明（schema），不能随便塞
     # auto_id=False 表示 id 由我们自己给（用 0,1,2...），方便和 chunk 对应
+    # enable_dynamic_field=False 表示不许 insert 时临时塞未声明的列
     schema = client.create_schema(auto_id=False, enable_dynamic_field=False)
 
     # 主键：整数 id，必须唯一

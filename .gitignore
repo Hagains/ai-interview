@@ -228,3 +228,6 @@ exercises/scratch.py
 # 向量库是运行产物（二进制，重建即变），不进仓库
 projects/rag_demo/data/chroma/
 projects/rag_demo/data/milvus.db/
+projects/rag_demo/rewrite/my_milvus.db/
+projects/rag_demo/rewrite/my_chunks.json
+projects/rag_demo/rewrite/my_answers.json
