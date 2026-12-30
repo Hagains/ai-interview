@@ -40,8 +40,8 @@ def rrf_fuse(per_group_results, k=RRF_K):
 
 if __name__ == "__main__":
     demo = {
-        "任务书.txt": [{"chunk_id": "A#1"}, {"chunk_id": "B#1"}],
-        "开题报告.txt": [{"chunk_id": "B#1"}, {"chunk_id": "C#2"}],
+        "文件A.txt": [{"chunk_id": "A#1"}, {"chunk_id": "B#1"}],
+        "文件B.txt": [{"chunk_id": "B#1"}, {"chunk_id": "C#2"}],
     }
     for x in rrf_fuse(demo):
         print(x["chunk_id"], x["rrf_score"], x["rrf_groups"])

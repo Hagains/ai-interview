@@ -10,13 +10,13 @@ from datetime import date
 
 # 每条 Wiki 条目必须有的字段，缺一个就算不合格
 REQUIRED_FIELDS = [
-    "wiki_id",     # 全局唯一编号，直接用来源块号，如 任务书.txt#0
+    "wiki_id",     # 全局唯一编号，直接用来源块号，如 文档A.txt#0
     "title",       # 条目短标题
     "kb_id",       # 所属知识库，如 kb_task / kb_report
     "summary",     # 一两句概述，只能来自原文
     "facts",       # 关键事实列表（数字、型号、结论），必须能在原文块里核对
-    "source",      # 来源文件名，如 任务书.txt
-    "chunk_ids",   # 反查原文块的编号列表，如 ["任务书.txt#0"]
+    "source",      # 来源文件名，如 文档A.txt
+    "chunk_ids",   # 反查原文块的编号列表，如 ["文档A.txt#0"]
     "updated_at",  # 编译日期
     "status",      # active / needs_review
 ]

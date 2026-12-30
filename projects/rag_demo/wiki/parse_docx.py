@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""把真实 .docx 文档抽成纯文本，存进 data/raw_real/ 作为 LLM Wiki 的原料。
+"""把 .docx 文档抽成纯文本，存进 data/raw_real/ 作为 LLM Wiki 的原料。
 
 为什么不用 python-docx：本机 pip 无网络，而 .docx 本质就是一个 zip 包，
 里面 word/document.xml 装着正文，用 Python 自带的 zipfile + xml.etree 就能读。
@@ -24,9 +24,9 @@ RAW_REAL_DIR = BASE_DIR / "data" / "raw_real"
 
 # 示例文件名 -> 知识库编号（kb_id）；换成自己的 .docx 后改这里即可
 FILE_TO_KB = {
-    "任务书.docx": "kb_task",        # 任务要求、技术指标
-    "开题报告.docx": "kb_report",    # 研究方案、硬件选型
-    "开题答辩讲稿.docx": "kb_report",
+    "文档A.docx": "kb_a",            # 示例文档 A
+    "文档B.docx": "kb_b",            # 示例文档 B
+    "文档C.docx": "kb_b",
 }
 
 # Word XML 的命名空间：元素名前面都带这个前缀，查找时必须写完整

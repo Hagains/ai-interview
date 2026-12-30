@@ -25,8 +25,8 @@
      再统一走精排和生成，不需要两套检索/生成代码。
 
 运行方式（需先启动本地模型服务，直接用 -q 提问即可）：
-    E:/anaconda/envs/ai-app/python.exe wiki/query.py -q "我的毕业设计题目是什么？"
-    E:/anaconda/envs/ai-app/python.exe wiki/query.py -q "任务书规定的起止日期是什么？" --retrieve-only
+    E:/anaconda/envs/ai-app/python.exe wiki/query.py -q "这份文档的主题是什么？"
+    E:/anaconda/envs/ai-app/python.exe wiki/query.py -q "文档里规定了哪些使用条件？" --retrieve-only
     E:/anaconda/envs/ai-app/python.exe wiki/query.py                   # 不传 -q 则跑内置 3 道示例题
 """
 
@@ -258,8 +258,8 @@ def main():
 
     # 怎么提问：直接 -q "你的问题"；不传就跑内置 3 道示例题
     questions = args.question or [
-        "我的毕业设计题目是什么？课题背景提到哪些室内安全隐患？",
-        "任务书规定的起止日期是什么？开题报告里列了哪些硬件模块？",
+        "这份文档的主题是什么？提到了哪些关键指标？",
+        "文档里规定了哪些使用条件？列出了哪些模块？",
         "2027年考研国家线是多少？",
     ][:args.limit]
 

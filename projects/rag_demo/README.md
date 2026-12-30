@@ -1,12 +1,16 @@
 # 本地离线 RAG 文档问答系统（rag_demo）
 
-基于本地大模型 + Milvus Lite + Cross-encoder 精排的文档问答系统。全流程离线运行，数据不出本机，用于验证 RAG 六大环节（切分 → 嵌入建库 → 粗筛 → 精排 → 生成 → 评测）的设计与调优。
+基于本地大模型 + Milvus Lite + Cross-encoder 精排的文档问答系统。全流程离线运行，数据不出本机；覆盖 RAG 六大环节（切分 → 嵌入建库 → 粗筛 → 精排 → 生成 → 评测），并进一步做了 LLM Wiki 编译、跨文件 RRF、Bank RAG Benchmark 评测驱动优化与 FastAPI 服务化。
 
 - **嵌入模型**：`BAAI/bge-small-zh-v1.5`（512 维，归一化）
 - **向量库**：Milvus Lite（COSINE + FLAT，显式 schema）
 - **重排模型**：`BAAI/bge-reranker-base`（Cross-encoder，输出相关性 logit）
-- **生成模型**：Strata 本地服务 `qwen4-35b-a3b-compact`（35B 总参 / 3B 激活的 MoE，RTX 4050 Laptop 6GB 可跑）
-- **语料**：`data/raw/` 下 5 篇脱敏虚构文档（星河智能室内环境监测仪相关），切出 38 块
+- **生成模型**：本地 35B `qwen4-35b-a3b-compact`（主生成 / 复核）；本地 7B Q4 `Qwen2.5-7B-Instruct`（llama.cpp Vulkan，快编）
+- **语料**：
+  - 基线：`data/raw/` 下 5 篇脱敏虚构文档（星河智能室内环境监测仪相关），切出 38 块（Step 1–6 演示）
+  - 主线：Bank RAG Benchmark 100 份 PDF（265 页，公开评测集）→ 2050 块 + 209 条 Wiki（原始 PDF 不随仓库分发）
+
+> 主线说明、关键指标与真实进度另见仓库根 `README.md` 与 `notes/项目全链路精读手册.md`。
 
 ---
 
@@ -35,6 +39,63 @@ flowchart TD
 ```
 
 **核心分工**：粗筛保「不漏」（快、全），精排保「排得准」（慢、准），System Prompt 保「不编造」（无答案就拒答）。
+
+---
+
+## 当前主线：Bank RAG + LLM Wiki + FastAPI
+
+> Step 1–6 是最初的 38 块小基线，用来把 RAG 每个环节讲清楚；当前主线已换成 Bank RAG Benchmark 的 100 份 PDF 与 LLM Wiki 质量治理。
+
+### 数据流（离线）
+
+```mermaid
+flowchart LR
+    A["100 份 PDF<br/>265 页"] -->|"prepare.py<br/>逐页清洗 + 按页 150/30 切块"| B["chunks.json<br/>2050 块"]
+    B -->|"build_rag_store.py<br/>bge 512 维"| C[("milvus.db<br/>2050 条 COSINE+FLAT")]
+    B -->|"select_subset.py<br/>页均衡 200 块"| D["subset_chunk_ids.json"]
+    D -->|"compile_wiki.py<br/>7B Q4 快编 + 强制 JSON"| E["wiki_entries.json<br/>209 条"]
+    E -->|"wiki/lint.py + 35B 复核"| F["Lint 100%<br/>209 active"]
+```
+
+**4 条防幻觉契约**：`wiki_id = chunk_id` 全局唯一；`chunk_ids / source / page` 由代码强写、不信任模型；`load_entries` 出处闸门（反查不到原文就丢弃）；Lint 数字硬核对 + 归一化 2-gram 覆盖率 ≥ 30%。
+
+### 检索优化 V1 → V3（同一 40 题，种子 42）
+
+| 版本 | 做法 | Recall@10 | MRR@3 | 无关题安全拒答 |
+|---|---|---:|---:|---:|
+| V1 | bge 向量粗筛 Top10 | 0.750 | 0.383 | 0.333 |
+| V2 | 粗筛 Top50 + 元数据加权 + rerank Top10 | 0.800 | 0.421 | 1.000 |
+| V3 | 查询拆分多路 + RRF(k=60) + 加权 + rerank | **0.825** | **0.425** | **1.000** |
+
+- 查询拆分：`split_question` 按标点切分句，保留含疑问线索的子句（1~4 路），原问题始终作一路兜底
+- 元数据加权：`meta_bonus` 按 pdf_file 的属地（成都 / 上海 / 苏州）、全国范围、年份匹配加减分
+- RRF：`score(c) = Σ 1/(k + rank_i(c))`，k=60，只看名次不看分数，天然处理多路量纲问题
+
+### 生成端闭环 + V4 拒答边界
+
+- `evaluate_bank_answer.py`：V3 检索 Top10 → 按 `chunk_id` 挂 Wiki 导航摘要（仅定位、不作依据）→ 35B 主生成要求 `【Axx 第N页】` → 页码硬校验（答案引用页码必须来自命中块）
+- 40 题结果：页码硬校验 1.000、检索引用完整性 1.000、答案页码溯源 1.000（有标注 13 题）、答案引用率 0.825、应答题不误拒率 0.875、应拒题正确拒答率 0.375
+- 9 个 badcase 全在拒答边界：`evaluate_bank_v4.py` 只改生成端提示词 + 评测口径（检索层 / 向量库 / RRF 参数不动），复测 **8/9 修复**——3 题提示词修复（允许跨文件综合归纳与对比），5 题口径修正（「拒绝并说明」「要求补充信息」属业务拒绝，不是资料不足拒答）；剩 BF-046 是真实资料缺口
+
+### FastAPI 服务
+
+```powershell
+python -m uvicorn api.main:app --port 8000   # 接口文档 http://127.0.0.1:8000/docs
+```
+
+| 接口 | 状态 | 说明 |
+|---|---|---|
+| `GET /health` | ✅ | 向量库 / Wiki 条目 / 本地模型可达性 |
+| `POST /query` | ✅ | V3 检索 + Wiki 导航 + 35B 生成 + 页码硬校验，返回引用与非法页码 |
+| `POST /ingest` `/lint` | 501 | 数据契约已定义，当前走离线管线 |
+
+- `lifespan` 启动时一次性加载 Milvus 连接、bge、Cross-encoder、35B 客户端与 Wiki 反查表（单例，不每请求重载）
+- `/query` 用普通 `def` 而不是 `async def`：检索与阻塞式 HTTP 调模型交给 FastAPI 线程池
+- Milvus Lite 的 `milvus.db` 单进程独占文件锁：服务常驻时不要同时跑离线评测脚本
+
+### 已知未完成（设计骨架）
+
+`multi_kb/store.py`（按 kb_id 分库检索）、`multi_kb/router.py`（规则 + LLM 库路由、`user_visible_kb_ids` 权限过滤）、`evaluate_multi.py`（路由准确率 / 串库率 / 跨库召回）仍是 TODO；已跑通的是跨文件 RRF 与多路查询 RRF。
 
 ---
 
@@ -242,9 +303,9 @@ gold in [h["chunk_id"] for h in hits]   # 出现 True 记 1，否则 False 记 0
 
 ---
 
-## Wiki × RAG 接通（wiki/query.py，当前主线）
+## Wiki × RAG 接通（wiki/query.py，链路 A）
 
-上面的 Step 1–6 是「5 篇虚构文档 → Milvus 单库 RAG」基线；`wiki/` 是「3 份真实毕业设计 docx → 74 块原文 → 74 条 Wiki 条目」的编译链路。两者原来各跑各的，`wiki/query.py` 用同一个 `chunk_id` 空间把它们接成一条链路：
+上面的 Step 1–6 是「5 篇虚构文档 → Milvus 单库 RAG」基线；`wiki/` 是「3 份业务 docx 文档（示例数据，原始内容不随仓库分发）→ 74 块原文 → 74 条 Wiki 条目」的编译链路。两者原来各跑各的，`wiki/query.py` 用同一个 `chunk_id` 空间把它们接成一条链路：
 
 ```mermaid
 flowchart TD
@@ -268,7 +329,7 @@ flowchart TD
 
 产物：`data/wiki_entry_vectors.json`（条目向量缓存）、`data/wiki_rag_answers.json`（带双层出处的回答）。
 
-**已知 badcase**：复合提问「任务书起止日期？开题报告硬件模块？」中，单条向量被前半句主导，`开题报告#7/#8` 余弦仅 0.33、排不进该文件 Top10，导致后半问被拒答。下一步可做查询拆分/改写，把复合问题拆成子问题分别检索再融合。
+**已知 badcase**：复合提问（如「文档规定了什么主题？又列出了哪些模块？」）中，单条向量被前半句主导，后半问相关块余弦仅 0.33、排不进该文件 Top10，导致后半问被拒答。下一步可做查询拆分/改写，把复合问题拆成子问题分别检索再融合。
 
 ## 运行方式
 

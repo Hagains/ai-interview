@@ -166,7 +166,7 @@ def write_report(prep, entries, failed, elapsed, info):
         "",
         "- 数据集：Bank RAG Benchmark（Gitee 公开评测集，CC BY 4.0，100 份 PDF / 265 页 / 450 题）",
         "- 全链路本地：嵌入 `bge-small-zh-v1.5`、向量库 `Milvus Lite`、模型仅走本机 127.0.0.1，不调用在线模型",
-        "- 真实毕业设计数据已移出 `data/` 并加入 `.gitignore`，不进公开仓库",
+        "- 个人项目原始数据已移出 `data/` 并加入 `.gitignore`，不进公开仓库",
         "",
         "## 2. 预处理与切分",
         "",
