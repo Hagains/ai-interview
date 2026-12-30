@@ -1,0 +1,48 @@
+[
+  {
+    "timestamp": "2026-12-30T12:31:13",
+    "backend": "strata",
+    "model": "qwen4-35b-a3b-compact",
+    "context": 4096,
+    "max_tokens": 500,
+    "chunks": 5,
+    "llm_calls": 5,
+    "cache_hits": 0,
+    "avg_sec_per_chunk": 38.3,
+    "json_success_rate": 1.0,
+    "gpu_used_mib": 4470,
+    "gpu_total_mib": 6141
+  },
+  {
+    "timestamp": "2026-12-30T13:43:12",
+    "backend": "llamacpp",
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "context": 4096,
+    "max_tokens": 500,
+    "chunks": 8,
+    "llm_calls": 8,
+    "cache_hits": 0,
+    "avg_sec_per_chunk": 3.8,
+    "json_success_rate": 1.0,
+    "schema_pass_rate": 1.0,
+    "lint_pass_rate": 1.0,
+    "gpu_used_mib": 4690,
+    "gpu_total_mib": 6141
+  },
+  {
+    "timestamp": "2026-12-30T13:49:15",
+    "backend": "llamacpp",
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "context": 4096,
+    "max_tokens": 500,
+    "chunks": 181,
+    "llm_calls": 169,
+    "cache_hits": 12,
+    "avg_sec_per_chunk": 1.8,
+    "json_success_rate": 1.0,
+    "schema_pass_rate": 1.0,
+    "lint_pass_rate": 0.9779,
+    "gpu_used_mib": 4793,
+    "gpu_total_mib": 6141
+  }
+]

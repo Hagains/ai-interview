@@ -26,3 +26,42 @@ CLOUD_MODEL = "qwen-plus"
 
 # 当前使用：改成 "local" 或 "cloud"
 ACTIVE = "local"
+
+# ============================================================
+# Bank RAG 离线管线配置（路径 / 数值 / 模型参数收敛到一处）
+# 所有路径用 pathlib 相对本文件拼接，兼容 Windows 与中文目录
+# ============================================================
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
+BANK_DIR = DATA_DIR / "bank_rag"
+BENCHMARK_DIR = DATA_DIR / "bank_rag_benchmark"
+
+# 路径
+CHUNKS_PATH = BANK_DIR / "chunks.json"
+ENTRIES_PATH = BANK_DIR / "wiki_entries.json"
+CACHE_PATH = BANK_DIR / "wiki_cache.json"
+SUBSET_PATH = BANK_DIR / "subset_chunk_ids.json"
+PREP_STATS_PATH = BANK_DIR / "preprocess_stats.json"
+REPORT_PATH = BANK_DIR / "统计报告.md"
+BENCH_PATH = BANK_DIR / "model_benchmark.json"
+DB_PATH = BANK_DIR / "milvus.db"
+XLSX_PATH = BENCHMARK_DIR / "bank-rag-benchmark-test-cases.xlsx"
+MODEL_CONFIG_PATH = BASE_DIR / "bank_pipeline" / "model_config.json"
+
+# 切分 / 检索 / 融合参数
+CHUNK_SIZE = 150
+CHUNK_OVERLAP = 30
+COLLECTION = "bank_rag"
+VECTOR_DIM = 512
+TOP_K = 10
+COARSE_K = 50
+RRF_K = 60
+RERANK_CANDIDATES = 20
+RERANK_MODEL = "BAAI/bge-reranker-base"
+REFUSE_BEHAVIORS = {"拒绝回答", "拒绝并说明", "要求补充信息"}
+
+# 编译与校验参数（7B / 35B 统一）
+CONTEXT_LIMIT = 4096
+MAX_TOKENS = 500
+LLM_TIMEOUT = 600
+LOG_LEVEL = "INFO"

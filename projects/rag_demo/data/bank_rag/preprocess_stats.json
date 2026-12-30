@@ -1,0 +1,714 @@
+{
+  "pdf_files": 100,
+  "pages": 265,
+  "removed_header_footer_lines": 532,
+  "cleaned_chars": 237592,
+  "chunk_count": 2050,
+  "per_doc": [
+    {
+      "doc_id": "A01",
+      "source": "A01_全国工程款专用账户操作规程_V3.0.txt",
+      "pages": 3,
+      "chars": 2104,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A02",
+      "source": "A02_成都分行建筑企业工程款专用账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2140,
+      "chunks": 19
+    },
+    {
+      "doc_id": "A03",
+      "source": "A03_上海分行建筑企业工程款专用账户操作规程_V2.1.txt",
+      "pages": 3,
+      "chars": 2113,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A04",
+      "source": "A04_苏州分行建筑企业工程款专用账户操作规程_V1.4.txt",
+      "pages": 3,
+      "chars": 2103,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A05",
+      "source": "A05_成都分行工程款专用账户操作规程_2024版.txt",
+      "pages": 3,
+      "chars": 2114,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A06",
+      "source": "A06_成都分行工程款专用账户操作规程_修订稿.txt",
+      "pages": 3,
+      "chars": 2080,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A07",
+      "source": "A07_成都分行异地施工项目临时账户操作规程_V1.1.txt",
+      "pages": 3,
+      "chars": 2090,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A08",
+      "source": "A08_成都分行建筑企业农民工工资专用账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 2117,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A09",
+      "source": "A09_全国企业基本存款账户操作规程_V4.2.txt",
+      "pages": 3,
+      "chars": 2073,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A100",
+      "source": "A100_委托贷款关联方与资金来源核验补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1808,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A10",
+      "source": "A10_上海分行普通企业基本存款账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 2079,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A11",
+      "source": "A11_上海自贸区企业基本存款账户操作规程_V1.5.txt",
+      "pages": 3,
+      "chars": 2081,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A12",
+      "source": "A12_上海分行小微企业基本存款账户操作规程_V1.3.txt",
+      "pages": 3,
+      "chars": 2091,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A13",
+      "source": "A13_上海分行普通企业基本存款账户操作规程_旧版.txt",
+      "pages": 3,
+      "chars": 2078,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A14",
+      "source": "A14_全国企业一般存款账户操作规程_V3.1.txt",
+      "pages": 3,
+      "chars": 2063,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A15",
+      "source": "A15_苏州分行制造业一般存款账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2076,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A16",
+      "source": "A16_高新技术企业一般存款账户操作规程_V1.0.txt",
+      "pages": 3,
+      "chars": 2092,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A17",
+      "source": "A17_全国注册验资临时存款账户操作规程_V2.3.txt",
+      "pages": 3,
+      "chars": 2103,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A18",
+      "source": "A18_全国项目临时存款账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 2061,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A19",
+      "source": "A19_全国异地施工临时存款账户操作规程_V2.2.txt",
+      "pages": 3,
+      "chars": 2082,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A20",
+      "source": "A20_全国银行承兑汇票保证金专用账户操作规程_V3.0.txt",
+      "pages": 3,
+      "chars": 2114,
+      "chunks": 18
+    },
+    {
+      "doc_id": "A21",
+      "source": "A21_全国对公账户版本与补充规则管理通告_V1.0.txt",
+      "pages": 2,
+      "chars": 1131,
+      "chunks": 10
+    },
+    {
+      "doc_id": "A22",
+      "source": "A22_成都工程款专用账户补充通知_2025版.txt",
+      "pages": 1,
+      "chars": 863,
+      "chunks": 7
+    },
+    {
+      "doc_id": "A23",
+      "source": "A23_上海普通基本存款账户参数调整通知_2025版.txt",
+      "pages": 1,
+      "chars": 757,
+      "chunks": 7
+    },
+    {
+      "doc_id": "A24",
+      "source": "A24_成都工程款专用账户材料核验清单及附件_V1.0.txt",
+      "pages": 2,
+      "chars": 967,
+      "chunks": 9
+    },
+    {
+      "doc_id": "A25",
+      "source": "A25_对公临时存款账户期限与延期问答_V1.0.txt",
+      "pages": 2,
+      "chars": 1066,
+      "chunks": 9
+    },
+    {
+      "doc_id": "A26",
+      "source": "A26_对公支付限额与工作日计算示例_V1.0.txt",
+      "pages": 2,
+      "chars": 1063,
+      "chunks": 10
+    },
+    {
+      "doc_id": "A27",
+      "source": "A27_对公开户异常与强化尽调升级指引_V2.0.txt",
+      "pages": 1,
+      "chars": 844,
+      "chunks": 7
+    },
+    {
+      "doc_id": "A28",
+      "source": "A28_成都工程款账户版本替代与撤回公告_2025-03.txt",
+      "pages": 1,
+      "chars": 835,
+      "chunks": 7
+    },
+    {
+      "doc_id": "A29",
+      "source": "A29_上海普通基本户版本替代说明_2025-04.txt",
+      "pages": 1,
+      "chars": 782,
+      "chunks": 7
+    },
+    {
+      "doc_id": "A30",
+      "source": "A30_企业对公账户开户常见问题与例外处理_FAQ_V1.0.txt",
+      "pages": 2,
+      "chars": 1042,
+      "chunks": 9
+    },
+    {
+      "doc_id": "A31",
+      "source": "A31_全国供应链保函保证金专用账户操作规程_V1.0.txt",
+      "pages": 1,
+      "chars": 705,
+      "chunks": 6
+    },
+    {
+      "doc_id": "A32",
+      "source": "A32_全国贷款受托支付监管账户操作规程_V1.0.txt",
+      "pages": 2,
+      "chars": 880,
+      "chunks": 8
+    },
+    {
+      "doc_id": "A33",
+      "source": "A33_全国房地产预售资金监管专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3028,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A34",
+      "source": "A34_上海分行房地产项目资本金监管账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3023,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A35",
+      "source": "A35_全国房地产预售资金监管专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3012,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A36",
+      "source": "A36_房地产预售资金重点监管额度补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1759,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A37",
+      "source": "A37_全国物业专项维修资金专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3053,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A38",
+      "source": "A38_成都分行物业服务费结算账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3035,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A39",
+      "source": "A39_全国物业专项维修资金专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3042,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A40",
+      "source": "A40_物业维修资金紧急支用补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1776,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A41",
+      "source": "A41_全国并购交易资金监管账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3087,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A42",
+      "source": "A42_苏州分行股权转让价款结算账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3066,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A43",
+      "source": "A43_全国并购交易资金监管账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3067,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A44",
+      "source": "A44_并购交易分阶段放款条件补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1796,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A45",
+      "source": "A45_全国企业债券募集资金专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3031,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A46",
+      "source": "A46_上海分行资产支持证券回款归集账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3037,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A47",
+      "source": "A47_全国企业债券募集资金专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3023,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A48",
+      "source": "A48_债券募集资金用途变更补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1772,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A49",
+      "source": "A49_全国政府非税收入归集专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3059,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A50",
+      "source": "A50_省级政府采购履约保证金账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3035,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A51",
+      "source": "A51_全国政府非税收入归集专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3057,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A52",
+      "source": "A52_政府非税收入电子对账补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1783,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A53",
+      "source": "A53_全国公益慈善捐赠资金专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3030,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A54",
+      "source": "A54_基金会日常运营结算账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3025,
+      "chunks": 25
+    },
+    {
+      "doc_id": "A55",
+      "source": "A55_全国公益慈善捐赠资金专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3013,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A56",
+      "source": "A56_大额及境外捐赠核验补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1762,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A57",
+      "source": "A57_全国破产管理人专用账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3037,
+      "chunks": 25
+    },
+    {
+      "doc_id": "A58",
+      "source": "A58_清算组企业清算结算账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2995,
+      "chunks": 25
+    },
+    {
+      "doc_id": "A59",
+      "source": "A59_全国破产管理人专用账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3020,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A60",
+      "source": "A60_法院紧急指令与共益债务支付补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1793,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A61",
+      "source": "A61_全国社会保障基金归集专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3058,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A62",
+      "source": "A62_企业年金缴费归集账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3037,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A63",
+      "source": "A63_全国社会保障基金归集专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3040,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A64",
+      "source": "A64_社会保障基金跨地区调拨补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1776,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A65",
+      "source": "A65_全国住房公积金归集专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 2984,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A66",
+      "source": "A66_住房补贴专项资金账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2953,
+      "chunks": 25
+    },
+    {
+      "doc_id": "A67",
+      "source": "A67_全国住房公积金归集专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 2969,
+      "chunks": 25
+    },
+    {
+      "doc_id": "A68",
+      "source": "A68_住房公积金批量提取支付补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1744,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A69",
+      "source": "A69_全国企业跨境人民币结算账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3049,
+      "chunks": 25
+    },
+    {
+      "doc_id": "A70",
+      "source": "A70_国内人民币贸易结算专户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2983,
+      "chunks": 25
+    },
+    {
+      "doc_id": "A71",
+      "source": "A71_全国企业跨境人民币结算账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3027,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A72",
+      "source": "A72_高风险国家和地区跨境人民币业务补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1793,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A73",
+      "source": "A73_全国外商投资企业外汇资本金账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3016,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A74",
+      "source": "A74_全国企业外债专用账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2983,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A75",
+      "source": "A75_全国外商投资企业外汇资本金账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3003,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A76",
+      "source": "A76_外汇资本金结汇支付参数补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1768,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A77",
+      "source": "A77_全国电商平台商户结算专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3071,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A78",
+      "source": "A78_支付机构客户备付金存管账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3039,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A79",
+      "source": "A79_全国电商平台商户结算专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3053,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A80",
+      "source": "A80_电商平台异常退款与拒付补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1787,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A81",
+      "source": "A81_全国保理业务应收账款回款专户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3017,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A82",
+      "source": "A82_供应链平台销售回款归集账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3017,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A83",
+      "source": "A83_全国保理业务应收账款回款专户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3011,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A84",
+      "source": "A84_保理债务人变更与间接回款补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1757,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A85",
+      "source": "A85_全国国内信用证保证金专用账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3038,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A86",
+      "source": "A86_国内信用证结算款专户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2975,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A87",
+      "source": "A87_全国国内信用证保证金专用账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3023,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A88",
+      "source": "A88_国内信用证保证金释放补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1787,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A89",
+      "source": "A89_全国票据池保证金专用账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3033,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A90",
+      "source": "A90_票据质押托管账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 2983,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A91",
+      "source": "A91_全国票据池保证金专用账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3019,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A92",
+      "source": "A92_票据池额度波动与补足保证金补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1788,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A93",
+      "source": "A93_全国银团贷款资金监管账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3072,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A94",
+      "source": "A94_单一银行项目贷款受托支付账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3021,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A95",
+      "source": "A95_全国银团贷款资金监管账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3055,
+      "chunks": 26
+    },
+    {
+      "doc_id": "A96",
+      "source": "A96_银团代理行指令与重大变更补充通知_2025版.txt",
+      "pages": 2,
+      "chars": 1815,
+      "chunks": 15
+    },
+    {
+      "doc_id": "A97",
+      "source": "A97_全国委托贷款资金专用账户操作规程_V2.0.txt",
+      "pages": 3,
+      "chars": 3094,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A98",
+      "source": "A98_企业集团资金池委托支付账户操作规程_V1.2.txt",
+      "pages": 3,
+      "chars": 3061,
+      "chunks": 27
+    },
+    {
+      "doc_id": "A99",
+      "source": "A99_全国委托贷款资金专用账户操作规程（旧版）_V1.0.txt",
+      "pages": 3,
+      "chars": 3080,
+      "chunks": 27
+    }
+  ],
+  "min_chunk_chars": 30,
+  "max_chunk_chars": 150,
+  "avg_chunk_chars": 141.9,
+  "chunk_size": 150,
+  "overlap": 30
+}

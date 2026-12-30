@@ -58,6 +58,7 @@ cover/
 
 # Django stuff:
 *.log
+logs/
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
@@ -191,7 +192,7 @@ cython_debug/
 #   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
 #   and can be added to the global gitignore or merged into this file.  For a more nuclear
 #   option (not recommended) you can uncomment the following to ignore the entire idea folder.
-# .idea/
+.idea/
 
 # Abstra
 #   Abstra is an AI-powered process automation framework.
@@ -231,3 +232,18 @@ projects/rag_demo/data/milvus.db/
 projects/rag_demo/rewrite/my_milvus.db/
 projects/rag_demo/rewrite/my_chunks.json
 projects/rag_demo/rewrite/my_answers.json
+projects/rag_demo/data/bank_rag/milvus.db/
+# 公开评测集（100 份 PDF 约 49MB，含嵌套 .git，可从 Gitee 重新克隆，不进本仓库）
+projects/rag_demo/data/bank_rag_benchmark/
+
+# 真实毕业设计数据备份（含真实姓名/学号，严禁上传公开仓库或送入在线模型）
+.workbuddy/backup_real_data_20261230/
+.workbuddy/backup_*/
+# 本地运行态与项目记忆目录，同样不进公开仓库
+.workbuddy/
+
+# 本地大模型权重与 llama.cpp 二进制（体积数 GB，仅本机使用，不进公开仓库）
+projects/rag_demo/bank_pipeline/models/
+projects/rag_demo/bank_pipeline/llama_cpp/
+projects/rag_demo/bank_pipeline/llama_cpp_vk/
+*.gguf

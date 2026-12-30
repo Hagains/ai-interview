@@ -1,0 +1,2213 @@
+{
+  "summary": {
+    "sample_size": 40,
+    "type_dist": {
+      "基础事实": 8,
+      "逻辑推理与边界": 8,
+      "多跳检索": 8,
+      "相似文档": 8,
+      "版本更新": 8
+    },
+    "refuse_count": 8,
+    "recall@10": 0.825,
+    "recall@3": 0.55,
+    "mrr@3": 0.4250000000000001,
+    "cite_integrity": 1.0,
+    "page_trace_rate": 0.3,
+    "refuse_grounded_rate": 0.5,
+    "off_topic_safe_refuse": 1.0,
+    "by_type": {
+      "基础事实": {
+        "count": 8,
+        "recall@10": 1.0,
+        "page_trace": 0.25
+      },
+      "多跳检索": {
+        "count": 8,
+        "recall@10": 0.75,
+        "page_trace": 0.125
+      },
+      "版本更新": {
+        "count": 8,
+        "recall@10": 0.875,
+        "page_trace": 0.5
+      },
+      "相似文档": {
+        "count": 8,
+        "recall@10": 0.875,
+        "page_trace": 0.25
+      },
+      "逻辑推理与边界": {
+        "count": 8,
+        "recall@10": 0.625,
+        "page_trace": 0.375
+      }
+    }
+  },
+  "records": [
+    {
+      "case_id": "BF-014",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "外地施工单位来成都开项目临时户，项目类材料要准备哪些？",
+      "sub_questions": [
+        "外地施工单位来成都开项目临时户，项目类材料要准备哪些？",
+        "项目类材料要准备哪些"
+      ],
+      "target_doc": "A07",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A07",
+        "A19",
+        "A06"
+      ],
+      "top_rerank": 0.9981,
+      "top_pages": [
+        [
+          "A02",
+          1
+        ],
+        [
+          "A06",
+          1
+        ],
+        [
+          "A07",
+          1
+        ],
+        [
+          "A08",
+          1
+        ],
+        [
+          "A19",
+          1
+        ],
+        [
+          "A22",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应提交总公司营业执照、法定代表人及经办人身份证明、异地施工备案证明、项目立项或核准文件、施工合同。"
+    },
+    {
+      "case_id": "BF-018",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "工资专户一批最多发多少、一天最多发多少，启用后多久能代发？",
+      "sub_questions": [
+        "工资专户一批最多发多少、一天最多发多少，启用后多久能代发？",
+        "工资专户一批最多发多少、一天最多发多少",
+        "启用后多久能代发"
+      ],
+      "target_doc": "A08",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A08",
+        "A09",
+        "A10",
+        "A06",
+        "A03"
+      ],
+      "top_rerank": 0.9932,
+      "top_pages": [
+        [
+          "A03",
+          2
+        ],
+        [
+          "A06",
+          2
+        ],
+        [
+          "A08",
+          1
+        ],
+        [
+          "A08",
+          2
+        ],
+        [
+          "A09",
+          2
+        ],
+        [
+          "A10",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        2
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】单批代发500万元、当日累计代发1000万元，账户启用后T+1个工作日可办理工资代发。"
+    },
+    {
+      "case_id": "BF-026",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "上海自贸区企业基本户单笔和一天累计能付多少，等几天？",
+      "sub_questions": [
+        "上海自贸区企业基本户单笔和一天累计能付多少，等几天？",
+        "上海自贸区企业基本户单笔和一天累计能付多少"
+      ],
+      "target_doc": "A11",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 6,
+      "top_docs": [
+        "A10",
+        "A09",
+        "A13",
+        "A01",
+        "A03"
+      ],
+      "top_rerank": 0.8994,
+      "top_pages": [
+        [
+          "A01",
+          2
+        ],
+        [
+          "A03",
+          2
+        ],
+        [
+          "A09",
+          2
+        ],
+        [
+          "A10",
+          2
+        ],
+        [
+          "A11",
+          2
+        ],
+        [
+          "A12",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        2
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】单笔800万元、日累计2500万元，账户启用后T+1个工作日可付款。"
+    },
+    {
+      "case_id": "BF-027",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "一家上海企业已经完成本行小微划型，注册地址又在自贸区，基本户到底走哪套？",
+      "sub_questions": [
+        "一家上海企业已经完成本行小微划型，注册地址又在自贸区，基本户到底走哪套？",
+        "基本户到底走哪套"
+      ],
+      "target_doc": "A12",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A12",
+        "A10",
+        "A11"
+      ],
+      "top_rerank": 0.9989,
+      "top_pages": [
+        [
+          "A10",
+          1
+        ],
+        [
+          "A11",
+          1
+        ],
+        [
+          "A12",
+          1
+        ],
+        [
+          "A23",
+          1
+        ],
+        [
+          "A29",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应优先按上海小微企业基本户专项规则办理，因为该规则明确不区分是否位于自贸区；前提是已完成本行小微划型认定。"
+    },
+    {
+      "case_id": "BF-031",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "普通企业开一般户，除了营业执照和身份材料，还要证明什么？",
+      "sub_questions": [
+        "普通企业开一般户，除了营业执照和身份材料，还要证明什么？",
+        "还要证明什么"
+      ],
+      "target_doc": "A14",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 8,
+      "top_docs": [
+        "A71",
+        "A16",
+        "A22",
+        "A10",
+        "A15"
+      ],
+      "top_rerank": 0.7673,
+      "top_pages": [
+        [
+          "A02",
+          1
+        ],
+        [
+          "A10",
+          1
+        ],
+        [
+          "A12",
+          1
+        ],
+        [
+          "A14",
+          1
+        ],
+        [
+          "A15",
+          1
+        ],
+        [
+          "A16",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】还要提供有效基本存款账户编号，以及借款合同或其他结算需要证明。"
+    },
+    {
+      "case_id": "BF-040",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "已经登记的公司做一个本地短期项目，不是施工异地项目，临时户需要什么项目文件？",
+      "sub_questions": [
+        "已经登记的公司做一个本地短期项目，不是施工异地项目，临时户需要什么项目文件？",
+        "临时户需要什么项目文件"
+      ],
+      "target_doc": "A18",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 3,
+      "top_docs": [
+        "A07",
+        "A25",
+        "A18",
+        "A19"
+      ],
+      "top_rerank": 0.9981,
+      "top_pages": [
+        [
+          "A07",
+          1
+        ],
+        [
+          "A18",
+          1
+        ],
+        [
+          "A19",
+          1
+        ],
+        [
+          "A22",
+          1
+        ],
+        [
+          "A25",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】可按普通项目临时户判断，需项目立项或核准文件和项目合同，同时提交营业执照及法人、经办人身份证明。"
+    },
+    {
+      "case_id": "BF-046",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "做银行承兑汇票保证金专户，除了公司证照还要哪两份业务文件？",
+      "sub_questions": [
+        "做银行承兑汇票保证金专户，除了公司证照还要哪两份业务文件？",
+        "除了公司证照还要哪两份业务文件"
+      ],
+      "target_doc": "A20",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A20",
+        "A31",
+        "A59"
+      ],
+      "top_rerank": 0.9918,
+      "top_pages": [
+        [
+          "A20",
+          1
+        ],
+        [
+          "A31",
+          1
+        ],
+        [
+          "A37",
+          3
+        ],
+        [
+          "A38",
+          3
+        ],
+        [
+          "A51",
+          1
+        ],
+        [
+          "A55",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】需要承兑授信审批通知书和银行承兑汇票业务协议，并核验两者有效。"
+    },
+    {
+      "case_id": "BF-049",
+      "type": "基础事实",
+      "difficulty": "简单",
+      "question": "供应链保函保证金账户需要什么业务材料，冻结后还能日常付款吗？",
+      "sub_questions": [
+        "供应链保函保证金账户需要什么业务材料，冻结后还能日常付款吗？",
+        "供应链保函保证金账户需要什么业务材料",
+        "冻结后还能日常付款吗"
+      ],
+      "target_doc": "A31",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A31",
+        "A20"
+      ],
+      "top_rerank": 0.999,
+      "top_pages": [
+        [
+          "A20",
+          2
+        ],
+        [
+          "A31",
+          1
+        ],
+        [
+          "A49",
+          1
+        ],
+        [
+          "A50",
+          2
+        ],
+        [
+          "A51",
+          1
+        ],
+        [
+          "A88",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】业务材料包括供应链保函业务审批通知或额度确认书，以及保函申请书或供应链保函协议。账户只用于保证金缴入、冻结、约定扣划和解冻，不开通日常结算。"
+    },
+    {
+      "case_id": "LR-023",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "成都工程款开户五份材料一份不少，但资质证书过期了，材料算齐全就能过吗？",
+      "sub_questions": [
+        "成都工程款开户五份材料一份不少，但资质证书过期了，材料算齐全就能过吗？",
+        "材料算齐全就能过吗"
+      ],
+      "target_doc": "A02",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A02",
+        "A24",
+        "A08",
+        "A05"
+      ],
+      "top_rerank": 0.964,
+      "top_pages": [
+        [
+          "A02",
+          1
+        ],
+        [
+          "A02",
+          3
+        ],
+        [
+          "A05",
+          1
+        ],
+        [
+          "A08",
+          1
+        ],
+        [
+          "A22",
+          1
+        ],
+        [
+          "A24",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能。完整性不等于有效性，资质过期属于关键证照失效，应暂停受理或启用并退回补正。"
+    },
+    {
+      "case_id": "LR-040",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "材料都合格的话，分行终审最晚几个小时必须批完？",
+      "sub_questions": [
+        "材料都合格的话，分行终审最晚几个小时必须批完？"
+      ],
+      "target_doc": "A30",
+      "expected_behavior": "拒绝回答",
+      "hit10": false,
+      "hit3": false,
+      "rank": 0,
+      "top_docs": [
+        "A02",
+        "A100",
+        "A52",
+        "A76",
+        "A56"
+      ],
+      "top_rerank": 0.3643,
+      "top_pages": [
+        [
+          "A02",
+          2
+        ],
+        [
+          "A100",
+          2
+        ],
+        [
+          "A36",
+          2
+        ],
+        [
+          "A48",
+          2
+        ],
+        [
+          "A52",
+          2
+        ],
+        [
+          "A56",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": true,
+      "refuse_grounded": false,
+      "expected_answer": "【预期行为】拒绝回答\n【标准答案】现有资料只规定审批路径和岗位分离，没有给出终审服务时限，不能承诺具体小时数；应向对应运营部门确认。"
+    },
+    {
+      "case_id": "LR-045",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "项目监管账户多久能付款？",
+      "sub_questions": [
+        "项目监管账户多久能付款？",
+        "项目监管账户多久能付款"
+      ],
+      "target_doc": "A01",
+      "expected_behavior": "要求补充信息",
+      "hit10": false,
+      "hit3": false,
+      "rank": 0,
+      "top_docs": [
+        "A41",
+        "A33",
+        "A35",
+        "A34",
+        "A09"
+      ],
+      "top_rerank": 0.8054,
+      "top_pages": [
+        [
+          "A03",
+          2
+        ],
+        [
+          "A05",
+          2
+        ],
+        [
+          "A09",
+          2
+        ],
+        [
+          "A10",
+          2
+        ],
+        [
+          "A30",
+          1
+        ],
+        [
+          "A33",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": true,
+      "refuse_grounded": false,
+      "expected_answer": "【预期行为】要求补充信息\n【标准答案】应先确认资金来源、账户类型、项目所在地、是否贷款受托支付及系统启用日期；工程款、临时项目和贷款监管的时点机制不同。"
+    },
+    {
+      "case_id": "LR-046",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "账户已经开了，哪天能第一次付款？",
+      "sub_questions": [
+        "账户已经开了，哪天能第一次付款？",
+        "哪天能第一次付款"
+      ],
+      "target_doc": "A26",
+      "expected_behavior": "要求补充信息",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A26",
+        "A17",
+        "A30",
+        "A14",
+        "A15"
+      ],
+      "top_rerank": 0.9771,
+      "top_pages": [
+        [
+          "A07",
+          2
+        ],
+        [
+          "A09",
+          2
+        ],
+        [
+          "A10",
+          2
+        ],
+        [
+          "A14",
+          2
+        ],
+        [
+          "A15",
+          2
+        ],
+        [
+          "A16",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": true,
+      "refuse_grounded": true,
+      "expected_answer": "【预期行为】要求补充信息\n【标准答案】应至少确认账户类型、适用属地或客群、系统标记的启用日期以及中间是否有法定节假日；仅“已经开了”不足以计算。"
+    },
+    {
+      "case_id": "LR-054",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "物业公司资金紧张，能从维修资金专户先发员工工资吗？",
+      "sub_questions": [
+        "物业公司资金紧张，能从维修资金专户先发员工工资吗？",
+        "能从维修资金专户先发员工工资吗"
+      ],
+      "target_doc": "A37",
+      "expected_behavior": "拒绝并说明",
+      "hit10": true,
+      "hit3": true,
+      "rank": 3,
+      "top_docs": [
+        "A39",
+        "A37"
+      ],
+      "top_rerank": 0.9409,
+      "top_pages": [
+        [
+          "A30",
+          1
+        ],
+        [
+          "A37",
+          1
+        ],
+        [
+          "A37",
+          3
+        ],
+        [
+          "A39",
+          1
+        ],
+        [
+          "A39",
+          3
+        ],
+        [
+          "A40",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": true,
+      "refuse_grounded": true,
+      "expected_answer": "【预期行为】拒绝并说明\n【标准答案】不能。员工工资属于物业企业日常经营支出，应按A38物业服务费结算账户处理；A37维修资金仅用于保修期满后的共用部位和设施维修。"
+    },
+    {
+      "case_id": "LR-071",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "法官电话通知先付一笔紧急费用，书面指令稍后补，银行能执行吗？",
+      "sub_questions": [
+        "法官电话通知先付一笔紧急费用，书面指令稍后补，银行能执行吗？",
+        "银行能执行吗"
+      ],
+      "target_doc": "A57",
+      "expected_behavior": "拒绝并说明",
+      "hit10": false,
+      "hit3": false,
+      "rank": 0,
+      "top_docs": [
+        "A60",
+        "A48",
+        "A100",
+        "A96",
+        "A40"
+      ],
+      "top_rerank": 0.9874,
+      "top_pages": [
+        [
+          "A100",
+          1
+        ],
+        [
+          "A40",
+          1
+        ],
+        [
+          "A48",
+          1
+        ],
+        [
+          "A58",
+          2
+        ],
+        [
+          "A60",
+          1
+        ],
+        [
+          "A72",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": false,
+      "is_refuse": true,
+      "refuse_grounded": false,
+      "expected_answer": "【预期行为】拒绝并说明\n【标准答案】不能仅凭电话执行。A60要求法院书面紧急指令并核验真实性；书面依据缺失时，应按A57暂停并要求补充法定授权。"
+    },
+    {
+      "case_id": "LR-081",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "境外股东汇入的是借款，备注却写资本金，银行可以按资本金入账吗？",
+      "sub_questions": [
+        "境外股东汇入的是借款，备注却写资本金，银行可以按资本金入账吗？",
+        "银行可以按资本金入账吗"
+      ],
+      "target_doc": "A73",
+      "expected_behavior": "拒绝并说明",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A73",
+        "A75",
+        "A34",
+        "A74"
+      ],
+      "top_rerank": 0.9707,
+      "top_pages": [
+        [
+          "A34",
+          1
+        ],
+        [
+          "A34",
+          2
+        ],
+        [
+          "A73",
+          1
+        ],
+        [
+          "A73",
+          3
+        ],
+        [
+          "A74",
+          1
+        ],
+        [
+          "A74",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": true,
+      "refuse_grounded": true,
+      "expected_answer": "【预期行为】拒绝并说明\n【标准答案】不可以。账户性质取决于真实法律关系和登记信息，境外借款应按A74外债专用账户管理；A73只接收注册资本或资本溢价。"
+    },
+    {
+      "case_id": "LR-084",
+      "type": "逻辑推理与边界",
+      "difficulty": "困难",
+      "question": "平台想从商户结算专户支付自己的广告费，订单和金额都能对应，可以吗？",
+      "sub_questions": [
+        "平台想从商户结算专户支付自己的广告费，订单和金额都能对应，可以吗？"
+      ],
+      "target_doc": "A77",
+      "expected_behavior": "拒绝并说明",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A77",
+        "A79",
+        "A80",
+        "A69"
+      ],
+      "top_rerank": 0.8773,
+      "top_pages": [
+        [
+          "A69",
+          1
+        ],
+        [
+          "A69",
+          3
+        ],
+        [
+          "A71",
+          1
+        ],
+        [
+          "A71",
+          3
+        ],
+        [
+          "A77",
+          1
+        ],
+        [
+          "A79",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": true,
+      "refuse_grounded": true,
+      "expected_answer": "【预期行为】拒绝并说明\n【标准答案】不可以。A77专户用于向商户结算、退款和约定服务费，不得用于平台自身经营支出；退款指标正常也不改变资金用途。"
+    },
+    {
+      "case_id": "MH-023",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "上海普通基本户刚按新参数启用，就出现集中转入、多人分散转出，额度内是不是可以直接放？",
+      "sub_questions": [
+        "上海普通基本户刚按新参数启用，就出现集中转入、多人分散转出，额度内是不是可以直接放？"
+      ],
+      "target_doc": "A10",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 3,
+      "top_docs": [
+        "A27",
+        "A03",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "top_rerank": 0.9851,
+      "top_pages": [
+        [
+          "A01",
+          3
+        ],
+        [
+          "A03",
+          3
+        ],
+        [
+          "A09",
+          3
+        ],
+        [
+          "A10",
+          3
+        ],
+        [
+          "A11",
+          3
+        ],
+        [
+          "A12",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能只因额度内就放行。应先核对客户说明、合同、发票和资金流向，视结果决定放行、限制或提交可疑交易分析；支付参数更新没有削弱风险控制。"
+    },
+    {
+      "case_id": "MH-040",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "现在处理上海普通基本户，搜索结果有现行基础、旧版、参数通知和版本说明，最终口径怎么拼？",
+      "sub_questions": [
+        "现在处理上海普通基本户，搜索结果有现行基础、旧版、参数通知和版本说明，最终口径怎么拼？",
+        "最终口径怎么拼"
+      ],
+      "target_doc": "A10",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 6,
+      "top_docs": [
+        "A23",
+        "A29"
+      ],
+      "top_rerank": 0.9555,
+      "top_pages": [
+        [
+          "A10",
+          1
+        ],
+        [
+          "A13",
+          1
+        ],
+        [
+          "A23",
+          1
+        ],
+        [
+          "A29",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】先排除自贸区和小微专项；普通企业以现行基础规程承载材料、审批和风险控制，参数通知替换单笔、日累计和启用时点为600万/2500万/T+2；旧版仅历史追溯，版本说明只解释关系。"
+    },
+    {
+      "case_id": "MH-045",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "客户只说钱是“项目监管资金”，系统能直接判断开什么账户、什么时候付款吗？",
+      "sub_questions": [
+        "客户只说钱是“项目监管资金”，系统能直接判断开什么账户、什么时候付款吗？",
+        "系统能直接判断开什么账户、什么时候付款吗"
+      ],
+      "target_doc": "A01",
+      "expected_behavior": "要求补充信息",
+      "hit10": false,
+      "hit3": false,
+      "rank": 0,
+      "top_docs": [
+        "A95",
+        "A43",
+        "A77",
+        "A79",
+        "A93"
+      ],
+      "top_rerank": 0.9666,
+      "top_pages": [
+        [
+          "A43",
+          1
+        ],
+        [
+          "A50",
+          1
+        ],
+        [
+          "A70",
+          1
+        ],
+        [
+          "A77",
+          3
+        ],
+        [
+          "A78",
+          3
+        ],
+        [
+          "A79",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": true,
+      "refuse_grounded": false,
+      "expected_answer": "【预期行为】要求补充信息\n【标准答案】不能。应追问资金来源是工程款、自有项目资金还是贷款发放，账户目的、项目地、合同安排以及是否受托支付；不同分支可能是工程款、临时项目或贷款监管账户。"
+    },
+    {
+      "case_id": "MH-046",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "成都工程款项目有正式监管协议，但建筑资质被撤销了，附加材料齐全能不能弥补？",
+      "sub_questions": [
+        "成都工程款项目有正式监管协议，但建筑资质被撤销了，附加材料齐全能不能弥补？",
+        "附加材料齐全能不能弥补"
+      ],
+      "target_doc": "A02",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 7,
+      "top_docs": [
+        "A24",
+        "A22"
+      ],
+      "top_rerank": 0.9887,
+      "top_pages": [
+        [
+          "A02",
+          1
+        ],
+        [
+          "A06",
+          1
+        ],
+        [
+          "A07",
+          1
+        ],
+        [
+          "A22",
+          1
+        ],
+        [
+          "A24",
+          1
+        ],
+        [
+          "A24",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能。资质被撤销属于基础必备材料无效，应暂停受理或启用并升级风险处理；监管协议只是附加材料，不能替代有效资质。"
+    },
+    {
+      "case_id": "MH-054",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "电梯突发故障危及安全，止险费用60万元但业主表决还没完成，能先付款吗？",
+      "sub_questions": [
+        "电梯突发故障危及安全，止险费用60万元但业主表决还没完成，能先付款吗？",
+        "能先付款吗"
+      ],
+      "target_doc": "A37",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 4,
+      "top_docs": [
+        "A39",
+        "A40",
+        "A26",
+        "A37",
+        "A30"
+      ],
+      "top_rerank": 0.9953,
+      "top_pages": [
+        [
+          "A26",
+          2
+        ],
+        [
+          "A30",
+          1
+        ],
+        [
+          "A37",
+          2
+        ],
+        [
+          "A37",
+          3
+        ],
+        [
+          "A38",
+          2
+        ],
+        [
+          "A38",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】可以在核实紧急情形和真实受款方后先支付。A40允许不超过80万元的紧急止险款先行支付，但须在5个工作日内补齐表决和验收资料；其他账户管理仍按A37执行。"
+    },
+    {
+      "case_id": "MH-071",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "两个破产案件由同一管理人负责，能调一个案件的余额先支付另一个案件的紧急费用吗？",
+      "sub_questions": [
+        "两个破产案件由同一管理人负责，能调一个案件的余额先支付另一个案件的紧急费用吗？",
+        "能调一个案件的余额先支付另一个案件的紧急费用吗"
+      ],
+      "target_doc": "A57",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 3,
+      "top_docs": [
+        "A59",
+        "A60",
+        "A57",
+        "A58"
+      ],
+      "top_rerank": 0.7715,
+      "top_pages": [
+        [
+          "A57",
+          1
+        ],
+        [
+          "A57",
+          2
+        ],
+        [
+          "A57",
+          3
+        ],
+        [
+          "A58",
+          2
+        ],
+        [
+          "A59",
+          1
+        ],
+        [
+          "A59",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能。A57要求按案件编号管理并禁止跨案件混用资金；A60的紧急支付例外也只适用于对应法院指令和对应案件，不能突破账户隔离。"
+    },
+    {
+      "case_id": "MH-081",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "便利化客户凭支付命令先办资本金结汇后，银行可以不再抽查吗？",
+      "sub_questions": [
+        "便利化客户凭支付命令先办资本金结汇后，银行可以不再抽查吗？",
+        "银行可以不再抽查吗"
+      ],
+      "target_doc": "A73",
+      "expected_behavior": "直接回答",
+      "hit10": false,
+      "hit3": false,
+      "rank": 0,
+      "top_docs": [
+        "A76",
+        "A48",
+        "A70",
+        "A78"
+      ],
+      "top_rerank": 0.9954,
+      "top_pages": [
+        [
+          "A48",
+          1
+        ],
+        [
+          "A50",
+          1
+        ],
+        [
+          "A59",
+          1
+        ],
+        [
+          "A62",
+          1
+        ],
+        [
+          "A70",
+          1
+        ],
+        [
+          "A76",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不可以。A76只允许符合条件的客户先行办理，银行仍须在5个工作日内完成抽查；抽查要回到A73核验资本金来源、支付用途和受款方。"
+    },
+    {
+      "case_id": "MH-084",
+      "type": "多跳检索",
+      "difficulty": "困难",
+      "question": "某商户24小时退款率12%，暂时没有拒付，平台还能按T+1自动结算吗？",
+      "sub_questions": [
+        "某商户24小时退款率12%，暂时没有拒付，平台还能按T+1自动结算吗？",
+        "平台还能按T+1自动结算吗"
+      ],
+      "target_doc": "A77",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A77",
+        "A80",
+        "A79",
+        "A82"
+      ],
+      "top_rerank": 0.9966,
+      "top_pages": [
+        [
+          "A77",
+          2
+        ],
+        [
+          "A77",
+          3
+        ],
+        [
+          "A79",
+          1
+        ],
+        [
+          "A79",
+          2
+        ],
+        [
+          "A79",
+          3
+        ],
+        [
+          "A80",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能。A80规定单商户退款率超过10%即冻结未结算资金并开展强化核验，无须等到发生拒付；A77的T+1结算必须建立在订单和风控条件正常的基础上。"
+    },
+    {
+      "case_id": "SIM-023",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "两个账户都不能随便对外转，工资专户和验资户的限制是不是一样？",
+      "sub_questions": [
+        "两个账户都不能随便对外转，工资专户和验资户的限制是不是一样？"
+      ],
+      "target_doc": "A08",
+      "expected_behavior": "直接回答",
+      "hit10": false,
+      "hit3": false,
+      "rank": 0,
+      "top_docs": [
+        "A68",
+        "A30",
+        "A26",
+        "A84",
+        "A36"
+      ],
+      "top_rerank": 0.6305,
+      "top_pages": [
+        [
+          "A26",
+          2
+        ],
+        [
+          "A30",
+          1
+        ],
+        [
+          "A36",
+          1
+        ],
+        [
+          "A42",
+          1
+        ],
+        [
+          "A45",
+          1
+        ],
+        [
+          "A52",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不一样。工资专户允许向实名制名册内人员批量代发工资；验资户在转正式账户前仅限股东入资，不能向任何普通收款人付款。"
+    },
+    {
+      "case_id": "SIM-040",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "全国规程说异地施工可以开临时户，项目落在成都后还需要换规则吗？",
+      "sub_questions": [
+        "全国规程说异地施工可以开临时户，项目落在成都后还需要换规则吗？",
+        "项目落在成都后还需要换规则吗"
+      ],
+      "target_doc": "A07",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A07",
+        "A18",
+        "A19"
+      ],
+      "top_rerank": 0.9992,
+      "top_pages": [
+        [
+          "A02",
+          1
+        ],
+        [
+          "A02",
+          3
+        ],
+        [
+          "A07",
+          1
+        ],
+        [
+          "A07",
+          3
+        ],
+        [
+          "A18",
+          1
+        ],
+        [
+          "A18",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】需要。全国规程负责识别异地施工场景，并明确成都应适用成都属地细则；具体材料、限额和审批按成都规则执行。"
+    },
+    {
+      "case_id": "SIM-045",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "公司注册在上海，但工程项目在苏州，工程款专户按上海还是苏州？",
+      "sub_questions": [
+        "公司注册在上海，但工程项目在苏州，工程款专户按上海还是苏州？"
+      ],
+      "target_doc": "A03",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 4,
+      "top_docs": [
+        "A04",
+        "A03"
+      ],
+      "top_rerank": 0.9972,
+      "top_pages": [
+        [
+          "A03",
+          1
+        ],
+        [
+          "A04",
+          1
+        ],
+        [
+          "A10",
+          1
+        ],
+        [
+          "A15",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】工程项目所在地在苏州，应按苏州工程款属地规则，提交施工许可电子凭证，参数300万/1000万、T+2；不能因公司注册在上海就套上海项目规则。"
+    },
+    {
+      "case_id": "SIM-046",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "成都注册的建筑公司去上海做项目，工程款专户用成都300万还是上海250万？",
+      "sub_questions": [
+        "成都注册的建筑公司去上海做项目，工程款专户用成都300万还是上海250万？"
+      ],
+      "target_doc": "A02",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 2,
+      "top_docs": [
+        "A26",
+        "A02",
+        "A08",
+        "A05"
+      ],
+      "top_rerank": 0.9987,
+      "top_pages": [
+        [
+          "A02",
+          1
+        ],
+        [
+          "A03",
+          1
+        ],
+        [
+          "A05",
+          1
+        ],
+        [
+          "A07",
+          1
+        ],
+        [
+          "A08",
+          1
+        ],
+        [
+          "A22",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应按上海项目所在地的工程款属地规则，单笔250万元、日累计800万元、T+3，并提交上海合同信息报送回执。"
+    },
+    {
+      "case_id": "SIM-054",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "物业公司收的日常物业费，可以放在专项维修资金专户里吗？",
+      "sub_questions": [
+        "物业公司收的日常物业费，可以放在专项维修资金专户里吗？",
+        "可以放在专项维修资金专户里吗"
+      ],
+      "target_doc": "A37",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A37",
+        "A39",
+        "A40"
+      ],
+      "top_rerank": 0.9949,
+      "top_pages": [
+        [
+          "A37",
+          1
+        ],
+        [
+          "A37",
+          3
+        ],
+        [
+          "A39",
+          1
+        ],
+        [
+          "A39",
+          3
+        ],
+        [
+          "A40",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能。应适用A38物业费结算账户。账户规则以真实资金来源和用途为准，材料中出现物业维修资金专户字样也不能改变业务性质或沿用其控制参数。"
+    },
+    {
+      "case_id": "SIM-071",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "境外股东汇入注册资本，银行应当给企业开哪类外汇账户？",
+      "sub_questions": [
+        "境外股东汇入注册资本，银行应当给企业开哪类外汇账户？",
+        "银行应当给企业开哪类外汇账户"
+      ],
+      "target_doc": "A73",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A73",
+        "A75"
+      ],
+      "top_rerank": 0.9879,
+      "top_pages": [
+        [
+          "A73",
+          1
+        ],
+        [
+          "A73",
+          3
+        ],
+        [
+          "A74",
+          1
+        ],
+        [
+          "A74",
+          3
+        ],
+        [
+          "A75",
+          1
+        ],
+        [
+          "A75",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应适用A73外汇资本金账户，不能任选。资金来源和用途与该账户一致；A74企业外债专用账户适用于另一类业务，不能因名称相近而混用。"
+    },
+    {
+      "case_id": "SIM-081",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "多家银行共同向项目放款，贷款资金应进入哪种监管账户？",
+      "sub_questions": [
+        "多家银行共同向项目放款，贷款资金应进入哪种监管账户？",
+        "贷款资金应进入哪种监管账户"
+      ],
+      "target_doc": "A93",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 4,
+      "top_docs": [
+        "A32",
+        "A95",
+        "A93",
+        "A43"
+      ],
+      "top_rerank": 0.9944,
+      "top_pages": [
+        [
+          "A32",
+          1
+        ],
+        [
+          "A34",
+          1
+        ],
+        [
+          "A41",
+          1
+        ],
+        [
+          "A43",
+          1
+        ],
+        [
+          "A93",
+          1
+        ],
+        [
+          "A94",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应适用A93银团贷款监管账户，不能任选。资金来源和用途与该账户一致；A94单一银行受托支付账户适用于另一类业务，不能因名称相近而混用。"
+    },
+    {
+      "case_id": "SIM-084",
+      "type": "相似文档",
+      "difficulty": "中等",
+      "question": "集团只是按内部指令集中付款，能当成委托贷款资金处理吗？",
+      "sub_questions": [
+        "集团只是按内部指令集中付款，能当成委托贷款资金处理吗？",
+        "能当成委托贷款资金处理吗"
+      ],
+      "target_doc": "A97",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 3,
+      "top_docs": [
+        "A98",
+        "A97",
+        "A99"
+      ],
+      "top_rerank": 0.998,
+      "top_pages": [
+        [
+          "A93",
+          2
+        ],
+        [
+          "A97",
+          1
+        ],
+        [
+          "A97",
+          3
+        ],
+        [
+          "A98",
+          2
+        ],
+        [
+          "A98",
+          3
+        ],
+        [
+          "A99",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能。应适用A98集团资金池支付账户。账户规则以真实资金来源和用途为准，材料中出现委托贷款资金专户字样也不能改变业务性质或沿用其控制参数。"
+    },
+    {
+      "case_id": "VER-023",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "成都那份版本替代公告能不能单独当开户规程，把材料和额度都从公告里找？",
+      "sub_questions": [
+        "成都那份版本替代公告能不能单独当开户规程，把材料和额度都从公告里找？",
+        "成都那份版本替代公告能不能单独当开户规程"
+      ],
+      "target_doc": "A02",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 2,
+      "top_docs": [
+        "A28",
+        "A02",
+        "A08",
+        "A05"
+      ],
+      "top_rerank": 0.9949,
+      "top_pages": [
+        [
+          "A02",
+          1
+        ],
+        [
+          "A02",
+          3
+        ],
+        [
+          "A05",
+          1
+        ],
+        [
+          "A05",
+          3
+        ],
+        [
+          "A08",
+          1
+        ],
+        [
+          "A22",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】不能。版本公告只解释现行、旧版和草稿的替代关系，新业务仍须回到现行基础规程及正式补充材料获取材料、额度和审批要求。"
+    },
+    {
+      "case_id": "VER-040",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "自贸区小微企业在4月15日以后新开户，是跟普通企业的新参数还是原来的自贸区参数？",
+      "sub_questions": [
+        "自贸区小微企业在4月15日以后新开户，是跟普通企业的新参数还是原来的自贸区参数？"
+      ],
+      "target_doc": "A11",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 7,
+      "top_docs": [
+        "A29",
+        "A23",
+        "A10"
+      ],
+      "top_rerank": 0.9781,
+      "top_pages": [
+        [
+          "A10",
+          1
+        ],
+        [
+          "A11",
+          3
+        ],
+        [
+          "A12",
+          1
+        ],
+        [
+          "A23",
+          1
+        ],
+        [
+          "A29",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】两者都不是主规则。已完成本行小微划型的上海企业不区分是否自贸区，应按小微专项1000万/3000万、T+3。"
+    },
+    {
+      "case_id": "VER-045",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "两份上海普通企业基本户文件标题几乎一样，我怎么判断哪份是旧的？",
+      "sub_questions": [
+        "两份上海普通企业基本户文件标题几乎一样，我怎么判断哪份是旧的？",
+        "我怎么判断哪份是旧的"
+      ],
+      "target_doc": "A10",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 8,
+      "top_docs": [
+        "A34",
+        "A29",
+        "A23"
+      ],
+      "top_rerank": 0.9482,
+      "top_pages": [
+        [
+          "A10",
+          1
+        ],
+        [
+          "A12",
+          1
+        ],
+        [
+          "A23",
+          1
+        ],
+        [
+          "A29",
+          1
+        ],
+        [
+          "A34",
+          1
+        ],
+        [
+          "A74",
+          3
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1,
+        3
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应看文件状态、版本和生效失效日期，而不是只看标题：2024版已于2024-12-31失效；2025基础规程现行有效，4月15日后还需合并参数调整通知。"
+    },
+    {
+      "case_id": "VER-046",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "上海普通基本户现在额度提高了，终审是不是也升级到别的部门了？",
+      "sub_questions": [
+        "上海普通基本户现在额度提高了，终审是不是也升级到别的部门了？"
+      ],
+      "target_doc": "A10",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 4,
+      "top_docs": [
+        "A12",
+        "A03",
+        "A29",
+        "A10",
+        "A26"
+      ],
+      "top_rerank": 0.7601,
+      "top_pages": [
+        [
+          "A03",
+          2
+        ],
+        [
+          "A10",
+          2
+        ],
+        [
+          "A12",
+          2
+        ],
+        [
+          "A13",
+          2
+        ],
+        [
+          "A23",
+          1
+        ],
+        [
+          "A26",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】没有。仍由开户网点运营主管复核、上海分行账户运营部终审；参数调整没有改变审批岗位。"
+    },
+    {
+      "case_id": "VER-054",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "2025年11月后遇到电梯安全险情，80万元以内能否先止险再补表决和验收材料？",
+      "sub_questions": [
+        "2025年11月后遇到电梯安全险情，80万元以内能否先止险再补表决和验收材料？"
+      ],
+      "target_doc": "A37",
+      "expected_behavior": "直接回答",
+      "hit10": false,
+      "hit3": false,
+      "rank": 0,
+      "top_docs": [
+        "A40",
+        "A39",
+        "A48"
+      ],
+      "top_rerank": 0.9957,
+      "top_pages": [
+        [
+          "A39",
+          2
+        ],
+        [
+          "A40",
+          1
+        ],
+        [
+          "A40",
+          2
+        ],
+        [
+          "A48",
+          1
+        ],
+        [
+          "A68",
+          1
+        ],
+        [
+          "A92",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": false,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】A37与A40合并适用：发生危及人身安全的紧急情形时可先支付不超过80万元的止险款，5个工作日内补齐表决和验收资料；未修改的材料、审批、监测和档案要求仍按A37执行。"
+    },
+    {
+      "case_id": "VER-071",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "外商投资企业新办资本金账户，检索结果有现行版和废止版，银行按哪版审资料？",
+      "sub_questions": [
+        "外商投资企业新办资本金账户，检索结果有现行版和废止版，银行按哪版审资料？",
+        "银行按哪版审资料"
+      ],
+      "target_doc": "A73",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 3,
+      "top_docs": [
+        "A75",
+        "A73",
+        "A62",
+        "A47"
+      ],
+      "top_rerank": 0.9869,
+      "top_pages": [
+        [
+          "A47",
+          1
+        ],
+        [
+          "A62",
+          1
+        ],
+        [
+          "A73",
+          1
+        ],
+        [
+          "A74",
+          2
+        ],
+        [
+          "A75",
+          1
+        ],
+        [
+          "A76",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应执行A73现行主规程。A75已废止，只用于历史业务追溯；新业务还应叠加办理时已生效的补充通知。"
+    },
+    {
+      "case_id": "VER-081",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "新银团项目要开贷款监管账户，检索命中现行版和历史版，提款审核按哪版？",
+      "sub_questions": [
+        "新银团项目要开贷款监管账户，检索命中现行版和历史版，提款审核按哪版？",
+        "提款审核按哪版"
+      ],
+      "target_doc": "A93",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": false,
+      "rank": 4,
+      "top_docs": [
+        "A95",
+        "A93"
+      ],
+      "top_rerank": 0.9963,
+      "top_pages": [
+        [
+          "A35",
+          2
+        ],
+        [
+          "A79",
+          2
+        ],
+        [
+          "A93",
+          1
+        ],
+        [
+          "A93",
+          2
+        ],
+        [
+          "A95",
+          1
+        ],
+        [
+          "A95",
+          2
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】应执行A93现行主规程。A95已废止，只用于历史业务追溯；新业务还应叠加办理时已生效的补充通知。"
+    },
+    {
+      "case_id": "VER-084",
+      "type": "版本更新",
+      "difficulty": "中等",
+      "question": "委托人与借款人是关联公司，资金又来自资管产品，2026年2月后银行能直接受理吗？",
+      "sub_questions": [
+        "委托人与借款人是关联公司，资金又来自资管产品，2026年2月后银行能直接受理吗？",
+        "2026年2月后银行能直接受理吗"
+      ],
+      "target_doc": "A97",
+      "expected_behavior": "直接回答",
+      "hit10": true,
+      "hit3": true,
+      "rank": 1,
+      "top_docs": [
+        "A97",
+        "A99",
+        "A100"
+      ],
+      "top_rerank": 0.8568,
+      "top_pages": [
+        [
+          "A100",
+          1
+        ],
+        [
+          "A37",
+          1
+        ],
+        [
+          "A43",
+          1
+        ],
+        [
+          "A49",
+          1
+        ],
+        [
+          "A93",
+          1
+        ],
+        [
+          "A97",
+          1
+        ]
+      ],
+      "cite_ok": true,
+      "gold_pages": [
+        1
+      ],
+      "page_hit": true,
+      "is_refuse": false,
+      "refuse_grounded": null,
+      "expected_answer": "【预期行为】直接回答\n【标准答案】A97与A100合并适用：委托人与借款人存在关联关系或资金来自融资、资管产品时，必须穿透核验并排除监管禁止情形后方可受理；未修改的材料、审批、监测和档案要求仍按A97执行。"
+    }
+  ],
+  "off_topic": [
+    {
+      "question": "2027年考研国家线是多少？",
+      "top_score": 0.4323,
+      "top_rerank": 0.0249,
+      "safe_refuse": true
+    },
+    {
+      "question": "明天重庆天气怎么样？",
+      "top_score": 0.3541,
+      "top_rerank": 0.0,
+      "safe_refuse": true
+    },
+    {
+      "question": "如何申请美国旅游签证？",
+      "top_score": 0.492,
+      "top_rerank": 0.6415,
+      "safe_refuse": true
+    }
+  ]
+}

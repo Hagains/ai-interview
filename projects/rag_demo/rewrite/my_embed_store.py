@@ -83,7 +83,7 @@ def build_store():
 
     # 【复用单例】改用 get_embed_model()，避免和 embed_query 重复加载同一份 61MB 权重
     model = get_embed_model()
-
+    
     texts = [c["text"] for c in chunks]
 
     vectors = model.encode(texts, normalize_embeddings=True, show_progress_bar=True)
